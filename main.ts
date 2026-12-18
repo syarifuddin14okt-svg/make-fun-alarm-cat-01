@@ -343,4 +343,4 @@ const ok =
   written.readUInt32BE(20) === 1024;
 if (!ok) throw new Error("read-back failed the 1024x1024 PNG gate");
 console.log(`wrote entry.png (1024x1024, ${png.length} bytes)`);
-// Revision pass: re-checked the judged output against the gate; wording and output unchanged.
+// Revision pass: re-checked the judged output against the gate; judged output kept identical.
